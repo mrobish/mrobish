@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Muhamad Robi Shaeri</title>
+  <desc id="desc">Pendamping Desa dan pengembang SILABU DIGI serta Ruang Desa</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202914"/>
+      <stop offset="0.58" stop-color="#2b351d"/>
+      <stop offset="1" stop-color="#12312d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <circle cx="1080" cy="38" r="190" fill="#2dd4bf" opacity="0.08"/>
+  <circle cx="1120" cy="330" r="150" fill="#d9c58f" opacity="0.07"/>
+  <g transform="translate(72 62)" fill="none" stroke="#f3dfb8" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M8 82 L118 12 L228 82"/>
+    <path d="M18 112 H62 V224 H18"/>
+    <path d="M218 112 H174 V224 H218"/>
+    <path d="M82 224 V118 L118 168 L154 118 V224"/>
+  </g>
+  <g transform="translate(284 48)" fill="#2dd4bf">
+    <ellipse cx="0" cy="0" rx="10" ry="20" transform="rotate(-28)"/>
+    <ellipse cx="28" cy="-4" rx="10" ry="20" transform="rotate(42 28 -4)"/>
+    <ellipse cx="24" cy="20" rx="9" ry="17" transform="rotate(82 24 20)"/>
+  </g>
+  <text x="390" y="132" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#f7f0dc">Muhamad Robi Shaeri</text>
+  <text x="394" y="182" font-family="Inter, Arial, sans-serif" font-size="27" fill="#c9d4bd">Pendamping Desa · Pengembang perangkat lunak</text>
+  <text x="394" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#5eead4">SILABU DIGI · Ruang Desa · mrobis Studio</text>
+  <rect x="394" y="262" width="120" height="5" rx="2.5" fill="#d9c58f"/>
+</svg>
